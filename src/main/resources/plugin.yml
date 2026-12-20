@@ -1,0 +1,15 @@
+name: BreachSword
+version: '${project.version}'
+main: it.breachsword.BreachSwordPlugin
+api-version: '1.21.11'
+description: Custom sword with a 5-hit combo and a Warden shockwave
+commands:
+  breachsword:
+    description: Gives you the Breach Sword
+    usage: /breachsword [player]
+    aliases: [bsword]
+    permission: breachsword.give
+permissions:
+  breachsword.give:
+    description: Allows getting the Breach Sword
+    default: op

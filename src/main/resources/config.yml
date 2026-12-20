@@ -1,0 +1,12 @@
+# Consecutive hits needed for the special attack
+combo-hits: 5
+# Max time (in seconds) between hits before the combo resets
+combo-timeout-seconds: 3.0
+# True critical damage (ignores armor). 8.0 = 4 hearts
+critical-damage: 8.0
+# Shockwave radius (blocks)
+shockwave-radius: 7.0
+# Horizontal knockback strength of the shockwave
+shockwave-strength: 1.8
+# Upward push of the shockwave
+shockwave-lift: 0.6
